@@ -9,7 +9,7 @@ int main() {
     return 1;
   }
 
-  int price = age < 12 ? 70 : 120;
+  int price = age <= 12 ? 70 : 120;
 
   cout << price << '\n';
 }
