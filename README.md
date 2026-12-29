@@ -7,8 +7,8 @@
 ## Отчёт и видео
 
 - Отчёт (PDF): https://github.com/marginal23/git-conflict/blob/dev/docs/lab05-report.pdf
-- Видео, часть 1 (две копии, правки, отклонённый push, конфликт): https://github.com/marginal23/git-conflict/blob/dev/docs/lab05-video-part1.mp4
-- Видео, часть 2 (решение конфликта, проверка, новые коммиты): https://github.com/marginal23/git-conflict/blob/dev/docs/lab05-video-part2.mp4
+- Видео, часть 1 (две копии, правки, отклонённый push, конфликт): https://github.com/user-attachments/assets/ce25a8a1-22c9-4651-beec-64bf7081bba0
+- Видео, часть 2 (решение конфликта, проверка, новые коммиты): https://github.com/user-attachments/assets/bea9833e-7c7b-4e87-948b-7082915a2264
 
 На видео опыт повторён с нуля в новой папке, поэтому хеши коммитов там отличаются от хешей в этом репозитории и в отчёте.
 
@@ -48,7 +48,6 @@
 - `ticket.cpp`: программа после разрешения конфликта.
 - `examples.txt`: примеры возраста и цены.
 - `docs/lab05-report.pdf`: отчёт со снимками Git Bash.
-- `docs/lab05-video-part1.mp4`, `docs/lab05-video-part2.mp4`: видео со всеми шагами опыта.
 - `README.md`: описание работы.
 - `LICENSE`: лицензия MIT.
 - `.gitignore`: исключения для Visual Studio.
