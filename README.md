@@ -4,13 +4,9 @@
 
 Сатин Владимир, группа ПИ-261
 
-## Отчёт и видео
+## Отчёт
 
-- Отчёт (PDF): https://github.com/marginal23/git-conflict/blob/dev/docs/lab05-report.pdf
-- Видео, часть 1 (две копии, правки, отклонённый push, конфликт): https://github.com/user-attachments/assets/ce25a8a1-22c9-4651-beec-64bf7081bba0
-- Видео, часть 2 (решение конфликта, проверка, новые коммиты): https://github.com/user-attachments/assets/bea9833e-7c7b-4e87-948b-7082915a2264
-
-На видео опыт повторён с нуля в новой папке, поэтому хеши коммитов там отличаются от хешей в этом репозитории и в отчёте.
+Подробный отчёт со снимками Git Bash (PDF): https://github.com/marginal23/git-conflict/blob/dev/docs/lab05-report.pdf
 
 ## Цель
 
